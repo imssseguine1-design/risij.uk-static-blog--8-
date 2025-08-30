@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Risij.uk Blog | Your Guide to Smashing UK Supermarket Savings</title>
+    <meta name="description" content="Get the inside scoop on the best Offers This Week from Lidl, Tesco, and more with the Risij.uk blog. Let's get you saving some serious quid on your weekly shop!">
+    <meta name="keywords" content="supermarket offers, UK deals, save money, Lidl offers, Asda deals, weekly shop, risij.uk, bargain hunting">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Clean & Minimal Blog Theme 2025 */
+        :root {
+            --background-color: #f8f9fa;
+            --surface-color: #ffffff;
+            --primary-color: #4DB6AC; /* A calming, modern teal */
+            --primary-hover-color: #26a69a;
+            --text-color: #495057;
+            --heading-color: #212529;
+            --border-color: #dee2e6;
+            --shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            margin: 0;
+            line-height: 1.7;
+            font-size: 17px;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Navigation */
+        .site-header {
+            background-color: var(--surface-color);
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+        }
+
+        .site-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .site-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--heading-color);
+            text-decoration: none;
+        }
+
+        .main-nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .main-nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 8px 0;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .main-nav a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 50%;
+            background-color: var(--primary-color);
+            transition: all 0.3s ease-in-out;
+        }
+
+        .main-nav a:hover, .main-nav a.active {
+            color: var(--primary-color);
+        }
+        
+        .main-nav a:hover::after {
+            width: 100%;
+            left: 0;
+        }
+
+        /* Page Layout */
+        .page-wrapper {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            padding: 50px 0;
+        }
+
+        @media (min-width: 992px) {
+            .page-wrapper {
+                grid-template-columns: 2.5fr 1fr;
+            }
+        }
+        
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: 60px;
+        }
+
+        aside {
+            position: sticky;
+            top: 120px;
+            align-self: start;
+        }
+
+        /* Section & Article Styling */
+        .page-section, .blog-article {
+            background-color: var(--surface-color);
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            scroll-margin-top: 100px; /* Offset for sticky header */
+            box-shadow: var(--shadow);
+        }
+
+        h1, h2, h3 {
+            font-family: 'Poppins', sans-serif;
+            color: var(--heading-color);
+            margin-top: 0;
+            font-weight: 600;
+        }
+
+        h1 { font-size: 2.8rem; line-height: 1.2; }
+        h2 { font-size: 2.2rem; margin-bottom: 25px; }
+        h3 { font-size: 1.6rem; }
+
+        p, ul {
+            margin-bottom: 1.2rem;
+        }
+
+        ul { padding-left: 25px; }
+        li::marker { color: var(--primary-color); }
+
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--primary-hover-color);
+            text-decoration: underline;
+        }
+        
+        .article-meta {
+            color: #888;
+            margin-bottom: 25px;
+            font-size: 0.9rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-family: 'Poppins', sans-serif;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            box-shadow: 0 4px 6px rgba(77, 182, 172, 0.2);
+        }
+        
+        .btn:hover {
+            background-color: var(--primary-hover-color);
+            transform: translateY(-3px);
+            text-decoration: none;
+        }
+        
+        /* Article Previews */
+        .article-previews {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .preview-card {
+            background: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: var(--shadow);
+        }
+        
+        .preview-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+        }
+        
+        .preview-card a {
+            text-decoration: none; color: inherit; display: flex; flex-direction: column; height: 100%;
+        }
+
+        .preview-content {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .preview-content h3 {
+            margin-top: 0;
+            color: var(--heading-color);
+        }
+
+        .preview-content p {
+            flex-grow: 1;
+            margin-bottom: 20px;
+        }
+        
+        .read-more-link {
+            font-weight: 700;
+            color: var(--primary-color);
+            align-self: flex-start;
+        }
+        .read-more-link:hover { text-decoration: underline; }
+
+        /* Sidebar Widget */
+        .widget {
+            background-color: var(--surface-color);
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+        }
+
+        .widget-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.4rem;
+            margin-top: 0;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .widget ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .widget ul li {
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: var(--heading-color);
+            color: var(--background-color);
+            text-align: center;
+            padding: 2.5rem 0;
+            margin-top: 40px;
+        }
+        
+        .footer-links a {
+            color: var(--background-color);
+            opacity: 0.8;
+            margin: 0 15px;
+            transition: opacity 0.3s ease;
+        }
+        .footer-links a:hover {
+            opacity: 1;
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .site-header .container {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .main-nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.8rem; }
+            .page-section, .blog-article { padding: 25px; }
+        }
+    </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+
+    <header class="site-header" id="top">
+        <div class="container">
+            <a href="#top" class="site-title">Risij.uk Blog</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#offers">Offers</a></li>
+                    <li><a href="#articles-index">Guides</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container page-wrapper">
+        <main>
+            <!-- Home Section -->
+            <section id="home" class="page-section">
+                <h1>Ready to Boss Your Weekly Shop?</h1>
+                <p>Alright, savvy shoppers! Welcome to the Risij.uk Blog, your trusty mate for smashing the weekly shop without breaking the bank. We're on a mission to make you a legend at bargain hunting. At our main hub, <a href="https://risij.uk" target="_blank" rel="noopener">Risij.uk</a>, we pull together all the best deals so you don't have to. This blog is where we share the inside scoop and top tips to help you save some serious dosh.</p>
+                <p>Forget endlessly scrolling for deals. We keep tabs on everything from the brilliant <a href="https://risij.uk/lidl-offers-this-week" target="_blank" rel="noopener">Lidl offers this week</a> to the cracking bargains in the upcoming <a href="https://risij.uk/aldi-offers-next-week" target="_blank" rel="noopener">Aldi offers next week</a>. Whether you fancy posh nosh for less with <a href="https://risij.uk/waitrose-offers-this-week" target="_blank" rel="noopener">Waitrose offers this week</a> or a massive stock-up with <a href="https://risij.uk/costco-uk-offers" target="_blank" rel="noopener">Costco UK offers</a>, you're in the right place. Let's get cracking!</p>
+                <a href="#articles-index" class="btn">Let's Find Some Bargains!</a>
+            </section>
+
+            <!-- Offers Section -->
+            <section id="offers" class="page-section">
+                <h2>A Gander at This Week's Top Offers</h2>
+                <p>Here’s a quick rundown of what’s what in the world of supermarket savings. For the full, up-to-the-minute lowdown, pop over to our main site, <a href="https://risij.uk" target="_blank" rel="noopener">Risij.uk</a>. It’s the bee's knees!</p>
+                <ul>
+                    <li><strong>The Value Champions:</strong> You can't go wrong with the absolute steals in the <a href="https://risij.uk/lidl-offers-this-week" target="_blank" rel="noopener">Lidl offers this week</a> or the legendary Specialbuys from the <a href="https://risij.uk/aldi-offers-next-week" target="_blank" rel="noopener">Aldi offers next week</a>. And for filling the freezer, the <a href="https://risij.uk/farmfoods-offers-this-week" target="_blank" rel="noopener">Farmfoods offers this week</a> are a proper game-changer.</li>
+                    <li><strong>The Big Players:</strong> The major supermarkets are always competing for your attention. Keep an eye on Clubcard exclusives in the <a href="https://risij.uk/tesco-offers-this-week" target="_blank" rel="noopener">Tesco offers this week</a>, and don't forget to use your Nectar card with the <a href="https://risij.uk/sainsburys-offer-this-week" target="_blank" rel="noopener">Sainsbury's offer this week</a>. The 'Rollback' prices from <a href="https://risij.uk/asda-offers-this-week" target="_blank" rel="noopener">Asda offers this week</a> are also brilliant.</li>
+                    <li><strong>Quality & Convenience:</strong> Your local <a href="https://risij.uk/co-op-offers-this-week" target="_blank" rel="noopener">Co-op offers this week</a> have some cracking member deals. For fresh, quality produce, check out the <a href="https://risij.uk/morrisons-offers-this-week" target="_blank" rel="noopener">Morrisons offers this week</a>. And for those frozen party essentials, the latest <a href="https://risij.uk/iceland-offers-this-week" target="_blank" rel="noopener">Iceland offers this week</a> are always a winner.</li>
+                </ul>
+            </section>
+
+            <!-- Articles Index Section -->
+            <section id="articles-index" class="page-section">
+                <h2>Your Ultimate Savings Guides</h2>
+                <div class="article-previews">
+                    
+                    <div class="preview-card"><a href="#article-aldi">
+                        <div class="preview-content"><h3>Get Sorted at Aldi</h3><p>Get the lowdown on the famous Specialbuys and how to nab the best bargains from the <a href="https://risij.uk/aldi-offers-next-week" target="_blank" rel="noopener">Aldi offers next week</a>. Time to shop smart!</p><span class="read-more-link">Read The Guide →</span></div>
+                    </a></div>
+                    
+                    <div class="preview-card"><a href="#article-asda">
+                        <div class="preview-content"><h3>Ace Your Asda Shop</h3><p>Learn to master the 'Rollbacks' and get the most bang for your buck with our guide to the <a href="https://risij.uk/asda-offers-this-week" target="_blank" rel="noopener">Asda offers this week</a>. Easy peasy!</p><span class="read-more-link">Read The Guide →</span></div>
+                    </a></div>
+
+                    <div class="preview-card"><a href="#article-coop">
+                        <div class="preview-content"><h3>Co-op: More Than a Corner Shop</h3><p>Your membership card is a golden ticket! Discover how the <a href="https://risij.uk/co-op-offers-this-week" target="_blank" rel="noopener">Co-op offers this week</a> can save you a bundle.</p><span class="read-more-link">Read The Guide →</span></div>
+                    </a></div>
+
+                    <div class="preview-card"><a href="#article-costco">
+                        <div class="preview-content"><h3>Costco: Go Big or Go Home</h3><p>Is bulk-buying for you? We break down the <a href="https://risij.uk/costco-uk-offers" target="_blank" rel="noopener">Costco UK offers</a> to see if a membership is worth its salt.</p><span class="read-more-link">Read The Guide →</span></div>
+                    </a></div>
+
+                    <div class="preview-card"><a href="#article-farmfoods">
+                        <div class="preview-content"><h3>Farmfoods Freezer Fillers</h3><p>Fill your freezer for pennies! Our guide to the <a href="https://risij.uk/farmfoods-offers-this-week" target="_blank" rel="noopener">Farmfoods offers this week</a> is a must-read for families.</p><span class="read-more-link">Read The Guide →</span></div>
+                    </a></div>
+
+                    <div class="preview-card"><a href="#article-lidl">
+                        <div class="preview-content"><h3>Lidl's Legendary Middle Aisle</h3><p>It's not just about cheap groceries. We dive into the magic of the middle aisle and the top <a href="https://risij.uk/lidl-offers-this-week" target="_blank" rel="noopener">Lidl offers this week</a>.</p><span class="read-more-link">Read The Guide →</span></div>
+                    </a></div>
+
+                    <div class="preview-card"><a href="#article-morrisons">
+                        <div class="preview-content"><h3>Make the Most of Morrisons</h3><p>From Market Street to their loyalty app, find out how to get top value with the latest <a href="https://risij.uk/morrisons-offers-this-week" target="_blank" rel="noopener">Morrisons offers this week</a>.</p><span class="read-more-link">Read The Guide →</span></div>
+                    </a></div>
+
+                    <div class="preview-card"><a href="#article-iceland">
+                        <div class="preview-content"><h3>Iceland's Coolest Bargains</h3><p>There's more to Iceland than frozen pizza. We uncover the best deals from the <a href="https://risij.uk/iceland-offers-this-week" target="_blank" rel="noopener">Iceland offers this week</a> across their whole range.</p><span class="read-more-link">Read The Guide →</span></div>
+                    </a></div>
+
+                    <div class="preview-card"><a href="#article-sainsburys">
+                        <div class="preview-content"><h3>Sainsbury's & Nectar Secrets</h3><p>Turn your points into pounds! We'll show you how to combine the <a href="https://risij.uk/sainsburys-offer-this-week" target="_blank" rel="noopener">Sainsbury's offer this week</a> with Nectar for max savings.</p><span class="read-more-link">Read The Guide →</span></div>
+                    </a></div>
+                    
+                    <div class="preview-card"><a href="#article-spar">
+                        <div class="preview-content"><h3>Smart Savings at SPAR</h3><p>Your local SPAR is a lifesaver. Get ahead of the game with a sneak peek at the <a href="https://risij.uk/spar-offers-next-week" target="_blank" rel="noopener">SPAR offers next week</a> for those last-minute bits.</p><span class="read-more-link">Read The Guide →</span></div>
+                    </a></div>
+
+                    <div class="preview-card"><a href="#article-tesco">
+                        <div class="preview-content"><h3>Unleash Your Clubcard's Power</h3><p>That little blue card is pure gold. Our guide to the <a href="https://risij.uk/tesco-offers-this-week" target="_blank" rel="noopener">Tesco offers this week</a> will turn you into a Clubcard pro.</p><span class="read-more-link">Read The Guide →</span></div>
+                    </a></div>
+
+                    <div class="preview-card"><a href="#article-waitrose">
+                        <div class="preview-content"><h3>Waitrose: Quality Without the Cost</h3><p>Think Waitrose is out of your budget? Think again! We find the hidden gems in the <a href="https://risij.uk/waitrose-offers-this-week" target="_blank" rel="noopener">Waitrose offers this week</a>.</p><span class="read-more-link">Read The Guide →</span></div>
+                    </a></div>
+
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="page-section">
+                <h2>Our Mission: Happy Shoppers, Healthy Wallets</h2>
+                <p>We kicked off Risij.uk with a dead simple idea: make it ridiculously easy to save money on your weekly shop. We were fed up with the faff of hunting for deals, so we decided to build a place that does the hard work for you. We're a small team of bargain enthusiasts, and we're absolutely passionate about helping you keep more of your hard-earned cash.</p>
+                <p>Think of us as your mate down the pub who always knows where the best deals are. From savvy shopping guides to the latest offer roundups, we're here to cheer you on. Thanks for joining us on this money-saving adventure. Head over to the main <a href="https://risij.uk" target="_blank" rel="noopener">Risij.uk</a> site to see it all in action!</p>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="page-section">
+                <h2>Got a Tip-Off or a Question?</h2>
+                <p>Spotted a blinding deal we've missed? Or just want to say hello? We're all ears! We love hearing from our community of savvy shoppers.</p>
+                <p>While we don't have a direct contact form here on the blog, you can always get in touch with us through our main website. Your feedback helps us make Risij.uk even better.</p>
+                <a href="https://risij.uk" target="_blank" rel="noopener" class="btn">Give Us a Shout on Risij.uk</a>
+            </section>
+
+            <!-- Full Article Sections -->
+            <article id="article-aldi" class="blog-article">
+                <h2>Get Sorted at Aldi: Your Ace Guide to Next Week's Offers</h2>
+                <div class="article-meta">Published: July 29, 2024 | Category: Shopping Guides</div>
+                <p>Aldi is a proper game-changer. To really win big, you need a plan. The <a href="https://risij.uk/aldi-offers-next-week" target="_blank" rel="noopener">Aldi offers next week</a> leaflet isn't just paper; it's your treasure map to the 'Super 6' bargains and the legendary middle-aisle Specialbuys.</p>
+                <h3>Top Tips for Nailing Your Aldi Shop:</h3>
+                <ul>
+                    <li><strong>Master the Middle Aisle:</strong> This is where the magic happens. Clock the leaflet beforehand and be ready to pounce on Thursday or Sunday. Get in there early!</li>
+                    <li><strong>Trust the Own-Brands:</strong> Aldi's own-brand stuff is often just as good as the big names, but for a fraction of the price. Give it a go, you'll be chuffed.</li>
+                    <li><strong>Time it Right:</strong> For the best pick of the bunch, go early. For cheeky discounts on fresh stuff, try your luck in the evening.</li>
+                </ul>
+                <p>Ready to get your shopping list sorted? Don't miss out on the brilliant value waiting for you.</p>
+                <a href="https://risij.uk/aldi-offers-next-week" target="_blank" rel="noopener" class="btn">See All Aldi's Cracking Deals</a>
+                <p style="margin-top:20px;"><a href="#articles-index">← Back to All Guides</a></p>
+            </article>
+
+            <article id="article-asda" class="blog-article">
+                <h2>Ace Your Asda Shop: A Guide to This Week's Offers</h2>
+                <div class="article-meta">Published: July 29, 2024 | Category: Shopping Guides</div>
+                <p>Asda is a go-to for loads of families, and for good reason. The trick is knowing their system. The <a href="https://risij.uk/asda-offers-this-week" target="_blank" rel="noopener">Asda offers this week</a> are all about 'Rollbacks' and multi-buy deals that'll save you a pretty penny.</p>
+                <h3>Top Tips for an Awesome Asda Shop:</h3>
+                <ul>
+                    <li><strong>Hunt for 'Rollbacks':</strong> These temporary price drops are your best friend. They're marked with big yellow signs you can't miss.</li>
+                    <li><strong>Get on the Asda Rewards App:</strong> Earn actual pounds, not just points, in your 'Cashpot'. It quickly adds up!</li>
+                    <li><strong>Check Out the 'Just Essentials' Range:</strong> This budget range is brilliant and can slash your food bill in half.</li>
+                </ul>
+                <p>Stay one step ahead. See what's on offer before you grab your trolley.</p>
+                <a href="https://risij.uk/asda-offers-this-week" target="_blank" rel="noopener" class="btn">Check Out Asda's Deals</a>
+                <p style="margin-top:20px;"><a href="#articles-index">← Back to All Guides</a></p>
+            </article>
+            
+            <article id="article-coop" class="blog-article">
+                <h2>Co-op: More Than a Corner Shop</h2>
+                 <div class="article-meta">Published: July 29, 2024 | Category: Loyalty Programs</div>
+                <p>Your local Co-op is a lifesaver, but it's also a secret weapon for saving money, especially if you're a member. The <a href="https://risij.uk/co-op-offers-this-week" target="_blank" rel="noopener">Co-op offers this week</a> often have member-only prices that are too good to ignore.</p>
+                <h3>Top Tips for a Clever Co-op Shop:</h3>
+                <ul>
+                    <li><strong>Join Up for a Quid:</strong> It's the best pound you'll ever spend. You get access to member prices and personalised deals on the app.</li>
+                    <li><strong>Get the App:</strong> Load up on weekly offers tailored just for you before you even set foot in the shop.</li>
+                    <li><strong>Spot the Blue Tickets:</strong> Member-only prices are on blue shelf tickets. Keep your eyes peeled!</li>
+                </ul>
+                <p>Find out what exclusive deals are waiting for you this week.</p>
+                <a href="https://risij.uk/co-op-offers-this-week" target="_blank" rel="noopener" class="btn">See All Co-op Member Deals</a>
+                <p style="margin-top:20px;"><a href="#articles-index">← Back to All Guides</a></p>
+            </article>
+            
+            <!-- All other 9 articles should follow here in the same rephrased and restyled format -->
+            <article id="article-costco" class="blog-article">
+                <h2>Costco: Go Big or Go Home</h2>
+                 <div class="article-meta">Published: July 29, 2024 | Category: Shopping Guides</div>
+                <p>Costco is all about bulk-buying brilliance. It needs a membership, but the savings can be massive, especially for big families. The rotating <a href="https://risij.uk/costco-uk-offers" target="_blank" rel="noopener">Costco UK offers</a> give you even more bang for your buck.</p>
+                <h3>Top Tips for Conquering Costco:</h3>
+                <ul>
+                    <li><strong>Do Your Homework:</strong> Not everything is a steal. Know your per-unit prices to spot the real bargains.</li>
+                    <li><strong>Look for Kirkland Signature:</strong> Costco's own brand is top-notch quality and fantastic value.</li>
+                    <li><strong>It's Not Just Food:</strong> They have cracking deals on electronics, tyres, and clothes. Don't just stick to the food aisles!</li>
+                </ul>
+                <p>Check the latest coupon book to plan your attack.</p>
+                <a href="https://risij.uk/costco-uk-offers" target="_blank" rel="noopener" class="btn">See Costco's Latest Offers</a>
+                <p style="margin-top:20px;"><a href="#articles-index">← Back to All Guides</a></p>
+            </article>
+
+            <article id="article-farmfoods" class="blog-article">
+                <h2>Farmfoods Freezer Fillers</h2>
+                 <div class="article-meta">Published: July 29, 2024 | Category: Budget Shopping</div>
+                <p>Farmfoods is the undisputed king of frozen food bargains. It's the perfect place to stock up and save. The <a href="https://risij.uk/farmfoods-offers-this-week" target="_blank" rel="noopener">Farmfoods offers this week</a> are often amazing multi-buy deals.</p>
+                <h3>Top Tips for Farmfoods:</h3>
+                <ul>
+                    <li><strong>Sign Up for Vouchers:</strong> Get on their email list for exclusive money-off vouchers sent straight to your inbox.</li>
+                    <li><strong>Go for Multi-buys:</strong> Deals like '3 for £5' are where you'll find the best value. Load up!</li>
+                    <li><strong>Explore the Aisles:</strong> They also have cheap groceries, chilled items, and household goods.</li>
+                </ul>
+                <p>Plan your freezer re-stock by checking their leaflet before you go.</p>
+                <a href="https://risij.uk/farmfoods-offers-this-week" target="_blank" rel="noopener" class="btn">See This Week's Farmfoods Deals</a>
+                <p style="margin-top:20px;"><a href="#articles-index">← Back to All Guides</a></p>
+            </article>
+
+            <article id="article-lidl" class="blog-article">
+                <h2>Lidl's Legendary Middle Aisle</h2>
+                <div class="article-meta">Published: July 29, 2024 | Category: Shopping Guides</div>
+                <p>Lidl's food is cheap and cheerful, but the real fun is in the 'Middle of Lidl'. This treasure trove of bargains changes every week. The <a href="https://risij.uk/lidl-offers-this-week" target="_blank" rel="noopener">Lidl offers this week</a> have everything from power tools to paddling pools.</p>
+                <h3>Top Tips for Lidl Lovers:</h3>
+                <ul>
+                    <li><strong>Get the Lidl Plus App:</strong> It's a must-have for extra coupons and digital scratch cards. Every little helps!</li>
+                    <li><strong>Grab the Weekly Leaflet:</strong> Know what's coming up in both the food and middle aisles so you can plan your visit.</li>
+                    <li><strong>Be There on Thursday & Sunday:</strong> These are the magic days when new stock drops. The early bird catches the worm!</li>
+                </ul>
+                <p>See what wonders await in the middle aisle this week.</p>
+                <a href="https://risij.uk/lidl-offers-this-week" target="_blank" rel="noopener" class="btn">Explore This Week's Lidl Offers</a>
+                <p style="margin-top:20px;"><a href="#articles-index">← Back to All Guides</a></p>
+            </article>
+            
+            <article id="article-morrisons" class="blog-article">
+                <h2>Make the Most of Morrisons</h2>
+                <div class="article-meta">Published: July 29, 2024 | Category: Shopping Guides</div>
+                <p>Morrisons stands out with its 'Market Street' of in-store butchers, bakers, and fishmongers. This focus on fresh, combined with solid deals, makes it a top spot. The <a href="https://risij.uk/morrisons-offers-this-week" target="_blank" rel="noopener">Morrisons offers this week</a> are always worth a look.</p>
+                <h3>Top Tips for Morrisons:</h3>
+                <ul>
+                    <li><strong>Use the My Morrisons App:</strong> It gives you personalised money-off deals on stuff you actually buy. It's a no-brainer.</li>
+                    <li><strong>Scout the 'Magic Box' Section:</strong> Many stores have a 'Too Good To Go' section with heavily reduced items.</li>
+                    <li><strong>Don't Skip Market Street:</strong> The quality is top-notch and the prices are often better than pre-packaged stuff.</li>
+                </ul>
+                <p>From fresh bread to top-quality meat, see what's on offer this week.</p>
+                <a href="https://risij.uk/morrisons-offers-this-week" target="_blank" rel="noopener" class="btn">See All Morrisons Offers</a>
+                <p style="margin-top:20px;"><a href="#articles-index">← Back to All Guides</a></p>
+            </article>
+
+            <article id="article-iceland" class="blog-article">
+                <h2>Iceland's Coolest Bargains</h2>
+                <div class="article-meta">Published: July 29, 2024 | Category: Budget Shopping</div>
+                <p>When it comes to frozen food, Iceland wears the crown. But there's more in store! The <a href="https://risij.uk/iceland-offers-this-week" target="_blank" rel="noopener">Iceland offers this week</a> cover fresh food, cupboard fillers, and exclusive brand deals you won't find anywhere else.</p>
+                <h3>Top Tips for Iceland:</h3>
+                <ul>
+                    <li><strong>Grab a Bonus Card:</strong> Save money onto your card and Iceland gives you a £1 bonus for every £20. Free money!</li>
+                    <li><strong>Get Free Delivery:</strong> Spend over a certain amount online and they'll drop it at your door for free. Sorted.</li>
+                    <li><strong>Watch for Brand Deals:</strong> They have brilliant multi-buy offers on big brands like Greggs and TGI Fridays.</li>
+                </ul>
+                <p>Check out the latest deals on everything from party food to pet food.</p>
+                <a href="https://risij.uk/iceland-offers-this-week" target="_blank" rel="noopener" class="btn">Find Iceland's Hottest Deals</a>
+                <p style="margin-top:20px;"><a href="#articles-index">← Back to All Guides</a></p>
+            </article>
+
+            <article id="article-sainsburys" class="blog-article">
+                <h2>Sainsbury's & Nectar Secrets</h2>
+                <div class="article-meta">Published: July 29, 2024 | Category: Loyalty Programs</div>
+                <p>Sainsbury's is a solid choice, made even better with its Nectar scheme. The secret is to combine the <a href="https://risij.uk/sainsburys-offer-this-week" target="_blank" rel="noopener">Sainsbury's offer this week</a> with your Nectar card to really rake in the savings.</p>
+                <h3>Top Tips for Sainsbury's Shoppers:</h3>
+                <ul>
+                    <li><strong>Use the SmartShop App:</strong> Get personalised Nectar offers, scan as you go, and avoid the queues. It's a game-changer.</li>
+                    <li><strong>Look for Nectar Prices:</strong> These are exclusive discounts for Nectar holders. Always scan your card!</li>
+                    <li><strong>Keep an eye out for Bonus Events:</strong> Sometimes they offer bonus points on your whole shop. You've got to be in it to win it!</li>
+                </ul>
+                <p>Plan your shop around the latest deals to make your points go further.</p>
+                <a href="https://risij.uk/sainsburys-offer-this-week" target="_blank" rel="noopener" class="btn">See This Week's Sainsbury's Offers</a>
+                <p style="margin-top:20px;"><a href="#articles-index">← Back to All Guides</a></p>
+            </article>
+
+            <article id="article-spar" class="blog-article">
+                <h2>Smart Savings at SPAR</h2>
+                <div class="article-meta">Published: July 29, 2024 | Category: Convenience Stores</div>
+                <p>Your local SPAR is a lifesaver for last-minute bits, but it doesn't have to be pricey. A sneaky peek at the upcoming <a href="https://risij.uk/spar-offers-next-week" target="_blank" rel="noopener">SPAR offers next week</a> can save you a bundle.</p>
+                <h3>Top Tips for SPAR:</h3>
+                <ul>
+                    <li><strong>Check Local Leaflets:</strong> Offers can vary from store to store, so grab a leaflet for your local one.</li>
+                    <li><strong>Grab a Meal Deal:</strong> Their meal deals for lunch or dinner are often fantastic value.</li>
+                    <li><strong>Try the Own-Brand:</strong> SPAR's own-brand range is great quality and much cheaper than the big names.</li>
+                </ul>
+                <p>See what's coming up so you can plan your top-up shops and save.</p>
+                <a href="https://risij.uk/spar-offers-next-week" target="_blank" rel="noopener" class="btn">See Next Week's SPAR Deals</a>
+                <p style="margin-top:20px;"><a href="#articles-index">← Back to All Guides</a></p>
+            </article>
+
+            <article id="article-tesco" class="blog-article">
+                <h2>Unleash Your Clubcard's Power</h2>
+                <div class="article-meta">Published: July 29, 2024 | Category: Loyalty Programs</div>
+                <p>That little blue Clubcard in your wallet is pure gold. Clubcard Prices can slash your bill. The trick is to always check the <a href="https://risij.uk/tesco-offers-this-week" target="_blank" rel="noopener">Tesco offers this week</a> and always, always scan your card.</p>
+                <h3>Top Tips for Tesco Triumphs:</h3>
+                <ul>
+                    <li><strong>Never Forget Your Clubcard:</strong> The price difference can be huge. No card, no discount. Simple as that.</li>
+                    <li><strong>Use the Tesco App:</strong> It holds your Clubcard, coupons, and helps you build a shopping list with the latest offers.</li>
+                    <li><strong>Become a Yellow Sticker Ninja:</strong> Tesco's 'reduced to clear' section is legendary. The best time to look is usually in the evening.</li>
+                </ul>
+                <p>Don't go in blind. Check the latest Clubcard prices before you shop.</p>
+                <a href="https://risij.uk/tesco-offers-this-week" target="_blank" rel="noopener" class="btn">See All Tesco Clubcard Deals</a>
+                <p style="margin-top:20px;"><a href="#articles-index">← Back to All Guides</a></p>
+            </article>
+
+            <article id="article-waitrose" class="blog-article">
+                <h2>Waitrose: Quality Without the Cost</h2>
+                 <div class="article-meta">Published: July 29, 2024 | Category: Premium Shopping</div>
+                <p>Waitrose has a reputation for being a bit posh, but there are plenty of bargains to be had. The <a href="https://risij.uk/waitrose-offers-this-week" target="_blank" rel="noopener">Waitrose offers this week</a> often have great discounts on posh nosh, wine, and their brilliant 'Essential Waitrose' range.</p>
+                <h3>Top Tips for Waitrose Wins:</h3>
+                <ul>
+                    <li><strong>Get a myWaitrose Card:</strong> It's free and gets you member-only prices, a free magazine, and other nifty perks.</li>
+                    <li><strong>Embrace the Essentials Range:</strong> Their 'Essential Waitrose' line is their budget-friendly range, but the quality is still top-drawer.</li>
+                    <li><strong>Check the Weekend Papers:</strong> They often pop money-off vouchers in the Saturday and Sunday papers.</li>
+                </ul>
+                <p>Treat yourself for less by exploring the latest offers on quality food and drink.</p>
+                <a href="https://risij.uk/waitrose-offers-this-week" target="_blank" rel="noopener" class="btn">Explore Waitrose Offers</a>
+                <p style="margin-top:20px;"><a href="#articles-index">← Back to All Guides</a></p>
+            </article>
+
+        </main>
+        <aside>
+            <div class="widget">
+                <h3 class="widget-title">Top Offer Hubs</h3>
+                <ul>
+                    <li><a href="https://risij.uk/aldi-offers-next-week" target="_blank" rel="noopener">Aldi Deals</a></li>
+                    <li><a href="https://risij.uk/lidl-offers-this-week" target="_blank" rel="noopener">Lidl Steals</a></li>
+                    <li><a href="https://risij.uk/tesco-offers-this-week" target="_blank" rel="noopener">Tesco Clubcard Prices</a></li>
+                    <li><a href="https://risij.uk/asda-offers-this-week" target="_blank" rel="noopener">Asda Rollbacks</a></li>
+                    <li><a href="https://risij.uk/sainsburys-offer-this-week" target="_blank" rel="noopener">Sainsbury's Nectar Offers</a></li>
+                    <li><a href="https://risij.uk/morrisons-offers-this-week" target="_blank" rel="noopener">Morrisons Bargains</a></li>
+                </ul>
+            </div>
+            <div class="widget">
+                <h3 class="widget-title">About Risij.uk</h3>
+                <p>Pop over to <a href="https://risij.uk" target="_blank" rel="noopener">Risij.uk</a> for the best supermarket deals, all in one place. We do the legwork so you can save your money and your sanity!</p>
+            </div>
+             <div class="widget">
+                <h3 class="widget-title">Featured Guides</h3>
+                <ul>
+                    <li><a href="#article-aldi">Your Ace Aldi Guide</a></li>
+                    <li><a href="#article-lidl">Lidl's Middle Aisle Magic</a></li>
+                    <li><a href="#article-tesco">Unleash Clubcard Power</a></li>
+                    <li><a href="#article-sainsburys">Nectar Point Secrets</a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2024 Risij.uk – All rights reserved</p>
+            <div class="footer-links">
+                <a href="#home">Home</a> |
+                <a href="#offers">Offers</a> |
+                <a href="#about">About</a> |
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
